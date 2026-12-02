@@ -15,9 +15,10 @@ Every project ends with evidence that it works: a test script, plus short notes 
 
 ## Progress
 
-| ID  | Project        | Status | Video                        |
-| --- | -------------- | ------ | ---------------------------- |
-| E01 | Unit converter | done   | https://youtu.be/qiUPDzArUwg |
+| ID  | Project                    | Status      | Video                        |
+| --- | -------------------------- | ----------- | ---------------------------- |
+| E01 | Unit converter             | done        | https://youtu.be/qiUPDzArUwg |
+| E02 | Loan amortization schedule | in progress | -                            |
 
 ## Running a project
 
